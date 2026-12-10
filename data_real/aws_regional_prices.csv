@@ -1,0 +1,9 @@
+region,country,iso3,price_t3_medium,price_m5_large,currency,price_usd_hour
+eu-central-1,Germany,DEU,0.0464,0.107,USD,0.107
+eu-west-1,Ireland,IRL,0.0416,0.096,USD,0.096
+eu-west-2,United Kingdom,GBR,0.044,0.102,USD,0.102
+eu-west-3,France,FRA,0.0448,0.104,USD,0.104
+eu-north-1,Sweden,SWE,0.0376,0.087,USD,0.087
+eu-south-1,Italy,ITA,0.046,0.106,USD,0.106
+eu-south-2,Spain,ESP,0.0454,0.105,USD,0.105
+me-central-1,Türkiye (en yakın AWS),TUR,0.0482,0.111,USD,0.111
